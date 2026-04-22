@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kash Vo Store</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            margin: 50px auto;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        h1 {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>Kash Vo Store</h1>
+    <p>Everything Available</p>
+    <p>📍 Visit our shop in Kashmir</p>
+    <p>📞 Contact: 9682500854</p>
+    <p><b>No Online Orders - Shop Visit Only</b></p>
+</div>
+
+</body>
+</html>
